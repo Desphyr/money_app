@@ -1,0 +1,1 @@
+- [x] Update detail_page.dart UI to match insert_page layout: use ListView with Cards/Texts for type, category, description, amount, date; keep buttons at bottom.
